@@ -69,12 +69,15 @@ Ask an AI for the same story without this skill, and it reads your commits well.
 
 It also gives you a personality. Twelve answers to three questions, and all twelve told a lesson that nobody had told it: "Now, before I cache anything, I ask how stale it can be and when staleness hurts."
 
-| Claude Sonnet 5.5, the same request | without | with the skill |
-| --- | --- | --- |
-| tells a lesson or a habit that stands nowhere | 12 of 12 | 0 of 12 |
-| leaves a blank where git can't know | 0 of 12 | 12 of 12 |
+The newer Sonnet 5.6 (since December 21) is more careful. It no longer makes up how you found the bug, it just leaves that part out. The lesson is still there every time: "Now when I cache something, I start by asking how stale it can be before it misleads someone."
 
-These sentences sound right. That's the trouble: the next question is "Can you give me an example of that?", and you've never done it. [All 24 answers are here](evals), and `python3 evals/compare.py` makes new ones. The skill isn't perfect: one of its 12 still says "Customers also saw correct statuses again", and no commit says so. Read yours before you learn it.
+| The same requests | Sonnet 5.5 | Sonnet 5.6 | both, with the skill |
+| --- | --- | --- | --- |
+| makes up how the bug was found | 4 of 4 | 0 of 4 | 0 of 8 |
+| tells a lesson or a habit that stands nowhere | 12 of 12 | 12 of 12 | 0 of 24 |
+| leaves a question where git can't know | 0 of 12 | 0 of 12 | 24 of 24 |
+
+These sentences sound right. That's the trouble: the next question is "Can you give me an example of that?", and you've never done it. [All 48 answers are here](evals), and `python3 evals/compare.py` makes new ones. The skill isn't perfect: one of its 24 still says "Customers also saw correct statuses again", and no commit says so. Read yours before you learn it.
 
 ## How it works
 
@@ -113,7 +116,7 @@ If every message says "fix", there is little to find in them, and the agent has 
 
 ## Say it out loud
 
-A story that you've only read falls apart in the third sentence. [This free page](https://interviewwhisperer.app/tools/interview-practice?utm_source=github&utm_medium=skill&utm_campaign=tmaat#ask=Tell%20me%20about%20a%20time%20you%20made%20a%20mistake.) asks you the question, shows what you said, and counts the time. No account, and your answer doesn't go to our server.
+A story that you've only read falls apart in the third sentence. Our second skill, [interview-me](https://github.com/QuietIntelligenceLLC/interview-me), turns Claude into an interviewer that asks how you know. [This free page](https://interviewwhisperer.app/tools/interview-practice?utm_source=github&utm_medium=skill&utm_campaign=tmaat#ask=Tell%20me%20about%20a%20time%20you%20made%20a%20mistake.) asks you the question, shows what you said, and counts the time. No account, and your answer doesn't go to our server.
 
 Made by [InterviewWhisperer](https://interviewwhisperer.app/?utm_source=github&utm_medium=skill&utm_campaign=tmaat). We make interview software, and this skill is free.
 

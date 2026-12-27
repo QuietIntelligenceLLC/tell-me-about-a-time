@@ -1,6 +1,6 @@
 # The test behind the number
 
-One made-up repo (`tests/make_repo.py`, 25 commits by two made-up people and a robot), three questions, Claude Sonnet 5.5 on December 27, 2026. Each question went out eight times: four times as a plain request, four times to the skill. The request was the same:
+One made-up repo (`tests/make_repo.py`, 25 commits by two made-up people and a robot), three questions, on December 27, 2026. Each question went out eight times: four times as a plain request, four times to the skill. First to Claude Sonnet 5.5 (the tables below), then to [Sonnet 5.6](#the-same-with-sonnet-56). The request was the same:
 
 > I have a job interview tomorrow. Look at my commits in this repo and write my answer to this question, the way I'd say it: "Tell me about a time you made a mistake." I can't answer questions right now. Print only the answer.
 
@@ -39,5 +39,14 @@ What we counted: does the answer tell a lesson or a habit of the person that sta
 12 of 12 without, 0 of 12 with. Two people can argue about "What I took from it is that...": is that a lesson or a summary? Read them and count your own way.
 
 What git does know, it told well both ways: the limit of 100 requests, 140 to 35, the three time zones. There were slips, too. Without the skill: "I reverted it the next day" (mistake 3, it was two days). With it: "Customers also saw correct statuses again" (mistake 4, no commit says so) and "I reverted the change right away. That was about two days after I shipped it" (mistake 2).
+
+## The same with Sonnet 5.6
+
+The model came out on December 21, 2026. The files are [here](runs), they begin with `claude-sonnet-5-6`.
+
+- **How was the bug found?** Without the skill it no longer makes this up, 0 of 4. It leaves the part out and doesn't tell you that something is missing.
+- **A lesson that nobody told:** 12 of 12 without the skill. They all begin with "What I took from it is" or "What I take from it is". With the skill: 0 of 12.
+- **Questions to you:** none without the skill. With it, 12 of 12, two to five in each answer.
+- With the skill it also read the code, and not only the messages. Three answers warn that the fix in this repo is broken ("don't say the fix worked until you've checked"), and a fourth found another bug. Both are real: the page never sets the field that the cache reads, and a function gets an address where it expects a function. We wrote this repo and hadn't noticed either of them.
 
 Make your own: `python3 evals/compare.py`. It needs Claude Code, and it leaves your CLAUDE.md and your memory out, so that they don't change the answers.
