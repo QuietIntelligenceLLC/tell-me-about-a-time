@@ -116,7 +116,7 @@ If every message says "fix", there is little to find in them, and the agent has 
 
 ## Say it out loud
 
-A story that you've only read falls apart in the third sentence. Our second skill, [interview-me](https://github.com/QuietIntelligenceLLC/interview-me), turns Claude into an interviewer that asks how you know. [This free page](https://interviewwhisperer.app/tools/interview-practice?utm_source=github&utm_medium=skill&utm_campaign=tmaat#ask=Tell%20me%20about%20a%20time%20you%20made%20a%20mistake.) asks you the question, shows what you said, and counts the time. No account, and your answer doesn't go to our server.
+A story that you've only read falls apart in the third sentence. Our second skill, [tough-mock-interview](https://github.com/QuietIntelligenceLLC/tough-mock-interview), turns Claude into an interviewer that asks how you know. [This free page](https://interviewwhisperer.app/tools/interview-practice?utm_source=github&utm_medium=skill&utm_campaign=tmaat#ask=Tell%20me%20about%20a%20time%20you%20made%20a%20mistake.) asks you the question, shows what you said, and counts the time. No account, and your answer doesn't go to our server.
 
 Made by [InterviewWhisperer](https://interviewwhisperer.app/?utm_source=github&utm_medium=skill&utm_campaign=tmaat). We make interview software, and this skill is free.
 
