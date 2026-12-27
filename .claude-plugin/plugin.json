@@ -1,0 +1,23 @@
+{
+  "name": "tell-me-about-a-time",
+  "displayName": "Tell me about a time",
+  "version": "1.0.0",
+  "description": "Finds the interview stories in your git history and writes them the way you'd say them, with a commit behind every claim. Nothing is made up: what git can't know stays a blank until you fill it.",
+  "author": {
+    "name": "InterviewWhisperer",
+    "url": "https://interviewwhisperer.app"
+  },
+  "homepage": "https://github.com/QuietIntelligenceLLC/tell-me-about-a-time",
+  "repository": "https://github.com/QuietIntelligenceLLC/tell-me-about-a-time",
+  "license": "MIT",
+  "keywords": [
+    "interview",
+    "behavioral-interview",
+    "star-method",
+    "brag-document",
+    "self-review",
+    "resume",
+    "git-history",
+    "job-search"
+  ]
+}
