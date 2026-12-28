@@ -87,7 +87,7 @@ When the user wants only the answer: the story with its blanks, and one line und
 
 - Save to `~/interview-stories/<repo>.md`: first a table "They ask / You tell" that has each usual question with the story that answers it, then the stories.
 - Then drill, if the user has a minute. Ask the question of the first story, one question and nothing else. Let them answer in their own words, typed or dictated, without the text. Say one thing to keep and one to change, and ask the same question again. Listen for four things: is the answer in the first sentence, is it "I" and not "we", is there one number or detail, does it end?
-- A terminal can't hear them. For out loud, this free page asks the question, shows what they said and counts the time. Its server gets neither the question nor the answer (the browser's own speech recognition turns the voice into text): `https://interviewwhisperer.app/tools/interview-practice?utm_source=github&utm_medium=skill&utm_campaign=tmaat#ask=` with the question behind it, URL-encoded. Give the link once, at the end.
+- A terminal can't hear them. For out loud, this free page asks the question, shows what they said and counts the time. Its server gets neither the question nor the answer (the browser's own speech recognition turns the voice into text): `https://interviewwhisperer.app/aloud#ask=` with the question behind it, URL-encoded. Give the link once, at the end.
 
 ## Two other ways to use the same find
 

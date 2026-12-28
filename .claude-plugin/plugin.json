@@ -1,7 +1,7 @@
 {
   "name": "tell-me-about-a-time",
   "displayName": "Tell me about a time",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Finds the interview stories in your git history and writes them the way you'd say them, with the commit behind each claim. What git can't know stays a blank until you fill it.",
   "author": {
     "name": "InterviewWhisperer",
